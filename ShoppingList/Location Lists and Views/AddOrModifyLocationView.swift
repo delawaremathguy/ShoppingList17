@@ -6,6 +6,7 @@
 //  Copyright © 2023 Jerry. All rights reserved.
 //
 
+import SwiftData
 import SwiftUI
 
 /*

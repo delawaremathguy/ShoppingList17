@@ -25,7 +25,7 @@ extension ModelContext {
 		var fetchDescriptor = FetchDescriptor<Item>(predicate: predicate)
 		fetchDescriptor.fetchLimit = 1	// UUIDs are unique, right?
 		do {
-			let items = try fetch<Item>(fetchDescriptor)
+			let items = try fetch(fetchDescriptor)
 			return items.first
 		} catch let error {
 			print("*** cannot fetch items: \(error.localizedDescription)")
@@ -131,7 +131,7 @@ extension ModelContext {
 		var fetchDescriptor = FetchDescriptor<Location>()
 		fetchDescriptor.propertiesToFetch = [\.position]
 		do {
-			let locations = try fetch<Location>(fetchDescriptor)
+			let locations = try fetch(fetchDescriptor)
 			return locations.map({ $0.position }).filter({ $0 < kUnknownLocationPosition }).max()
 		} catch let error {
 			print("*** cannot fetch locations: \(error.localizedDescription)")
@@ -148,7 +148,7 @@ extension ModelContext {
 		var fetchDescriptor = FetchDescriptor<Location>(predicate: predicate)
 		fetchDescriptor.fetchLimit = 1
 		do {
-			let locations = try fetch<Location>(fetchDescriptor)
+			let locations = try fetch(fetchDescriptor)
 			return locations.first
 		} catch let error {
 			print("*** cannot fetch location with referenceID: \(error.localizedDescription)")

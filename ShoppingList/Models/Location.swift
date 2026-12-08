@@ -20,7 +20,7 @@ let kUnknownLocationPosition: Int = Int(INT32_MAX)
 @Model
 public class Location {
 	// see comment in Item model concerning the use of this UUID.
-	let referenceID: UUID = UUID()
+	var referenceID: UUID = UUID()
 	
 	var name: String = ""
 	var position: Int = 1

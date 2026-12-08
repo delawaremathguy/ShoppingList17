@@ -25,7 +25,7 @@ public class Item {
 	// data.  example: if you import data, we don't want to
 	// create a new Item (or Location) that already exists having
 	// the same UUID.
-	let referenceID: UUID = UUID()
+	var referenceID: UUID = UUID()
 	
 	var name: String = ""
 	var quantity: Int = 1
