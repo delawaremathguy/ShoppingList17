@@ -1,5 +1,7 @@
 #  About "ShoppingList17"
 
+> Note: SL17 is now officially closed for development and will come back to life sometime soon as SL27 as an entirely new app (with updated data model, app signature, and CloudKit container).  If we do this, you will need to run SL17 and archive your data, then later restore that data in the new SL27.
+
 ShoppingList17 is a simple iOS app to manage a shopping list that you can take to the grocery store with you, moving items off the list as you pick them up.  It persists data with SwiftData (optionally, synched across your personal devices using iCloud if you configure the app correctly), and is written entirely with Swift and SwiftUI.  This project was posted using Xcode 15 and requires iOS 17.0 or later.
 
 * In ShoppingList17, i will be exercising new iOS17-specific features, not the least of which is incorporation of the SwiftData and Observation frameworks.
